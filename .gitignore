@@ -1,0 +1,15 @@
+# 系统杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+~$*
+
+# 编辑器
+.vscode/
+.idea/
+
+# 本地笔记不入库（防止误带隐私信息）
+*.local.md
+notes/
